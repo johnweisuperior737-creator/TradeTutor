@@ -1,2 +1,2 @@
-# TradeMind-AI
+# TradeTutor
 An AI-assisted trading signal and risk management system built with Python
